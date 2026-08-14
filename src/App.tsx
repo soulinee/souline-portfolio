@@ -1,3 +1,6 @@
+import Navbar from "./components/layout/Navbar/Navbar";
+import Home from "./pages/Home";
+
 function App() {
   return (
     <div
@@ -12,8 +15,8 @@ function App() {
       }}
     >
       <div style={{ textAlign: "center" }}>
-        <h1>Souline Portfolio</h1>
-        <p>Portfolio is under construction 🚀</p>
+        <Navbar />
+      <Home />
       </div>
     </div>
   );
